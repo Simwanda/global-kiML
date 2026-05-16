@@ -1,0 +1,29 @@
+\begin{table}
+\caption{Train/Test performance of selected models (percentage-based metrics).}
+\label{tab:metrics_percent}
+\begin{tabular}{llrrrr}
+\toprule
+ &  & MAPE (%) & R² (%) & AI (%) & KGE (%) \\
+Model & Split &  &  &  &  \\
+\midrule
+\multirow[t]{2}{*}{RIDGE} & Train & 41.050000 & 93.520000 & 98.300000 & 95.340000 \\
+ & Test & 32.220000 & 90.790000 & 97.630000 & 95.140000 \\
+\cline{1-6}
+\multirow[t]{2}{*}{LASSO} & Train & 39.410000 & 93.460000 & 98.260000 & 94.400000 \\
+ & Test & 29.710000 & 90.800000 & 97.600000 & 94.640000 \\
+\cline{1-6}
+\multirow[t]{2}{*}{ELASTICNET} & Train & 41.060000 & 93.520000 & 98.300000 & 95.340000 \\
+ & Test & 32.210000 & 90.790000 & 97.630000 & 95.130000 \\
+\cline{1-6}
+\multirow[t]{2}{*}{DT} & Train & 12.890000 & 94.190000 & 98.480000 & 95.830000 \\
+ & Test & 22.910000 & 89.130000 & 97.160000 & 93.790000 \\
+\cline{1-6}
+\multirow[t]{2}{*}{KNN} & Train & 0.890000 & 99.850000 & 99.960000 & 99.890000 \\
+ & Test & 12.630000 & 95.940000 & 98.880000 & 89.880000 \\
+\cline{1-6}
+\multirow[t]{2}{*}{ADABOOST} & Train & 44.420000 & 97.800000 & 99.430000 & 91.760000 \\
+ & Test & 55.750000 & 94.760000 & 98.500000 & 87.420000 \\
+\cline{1-6}
+\bottomrule
+\end{tabular}
+\end{table}
